@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wolf-tech-wolf-tech.vercel.app/sitemap.xml
